@@ -1,0 +1,88 @@
+{
+  "cities": [
+    {
+      "cityName": "Castello de la Plana",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2026-01-30T20:42:37.152Z",
+      "notes": "av",
+      "position": {
+        "lat": "40.003053858074665",
+        "lng": "0.00048043186377189084"
+      },
+      "id": 73930386
+    },
+    {
+      "cityName": "Meerut",
+      "country": "India",
+      "emoji": "",
+      "date": "2026-01-30T20:43:39.370Z",
+      "notes": "india",
+      "position": {
+        "lat": "28.937275383366906",
+        "lng": "77.73834388947124"
+      },
+      "id": 73930387
+    },
+    {
+      "cityName": "Castello de la Plana",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2026-01-31T12:00:02.696Z",
+      "notes": "dskljckaj",
+      "position": {
+        "lat": "40.01041267179664",
+        "lng": "-0.029375106972753254"
+      },
+      "id": 73930388
+    },
+    {
+      "cityName": "Castello de la Plana",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2026-02-07T18:01:50.827Z",
+      "notes": "jkb",
+      "position": {
+        "lat": "40.02604751701328",
+        "lng": "-0.046018711956346"
+      },
+      "id": 73930389
+    },
+    {
+      "cityName": "Borriol",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2026-02-07T18:08:12.392Z",
+      "notes": "lk",
+      "position": {
+        "lat": "40.0423354771033",
+        "lng": "-0.0925178557764439"
+      },
+      "id": 73930390
+    },
+    {
+      "cityName": "San Juan de Moro",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2026-02-07T18:26:58.158Z",
+      "notes": "cahcba",
+      "position": {
+        "lat": "40.061000272347655",
+        "lng": "-0.10007858276367189"
+      },
+      "id": 73930391
+    },
+    {
+      "cityName": "Castello de la Plana",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2026-02-07T19:15:09.077Z",
+      "notes": "",
+      "position": {
+        "lat": "39.976294474114916",
+        "lng": "-0.0031639574717390326"
+      },
+      "id": 73930392
+    }
+  ]
+}
